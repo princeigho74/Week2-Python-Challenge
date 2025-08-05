@@ -1,0 +1,35 @@
+# Task 1: List of integers and compute the sum
+print("Task 1: Create a list of integers and compute the sum")
+int_list = list(map(int, input("Enter integers separated by spaces: ").split()))
+print("Sum of all integers:", sum(int_list))
+print("-" * 40)
+
+# Task 2: Tuple of book names and print each one
+print("Task 2: Tuple of favorite books")
+favorite_books = ("The Alchemist", "1984", "To Kill a Mockingbird", "Sapiens", "The Great Gatsby")
+for book in favorite_books:
+    print(book)
+print("-" * 40)
+
+# Task 3: Dictionary for personal info
+print("Task 3: Dictionary to store user information")
+person_info = {}
+person_info['name'] = input("Enter your name: ")
+person_info['age'] = input("Enter your age: ")
+person_info['favorite_color'] = input("Enter your favorite color: ")
+print("User Info Dictionary:", person_info)
+print("-" * 40)
+
+# Task 4: Common elements in two sets
+print("Task 4: Common elements in two sets")
+set1 = set(map(int, input("Enter integers for Set 1 (space-separated): ").split()))
+set2 = set(map(int, input("Enter integers for Set 2 (space-separated): ").split()))
+common_set = set1.intersection(set2)
+print("Common elements:", common_set)
+print("-" * 40)
+
+# Task 5: List comprehension for words with odd number of characters
+print("Task 5: Words with odd number of characters")
+words = input("Enter some words separated by spaces: ").split()
+odd_words = [word for word in words if len(word) % 2 != 0]
+print("Words with odd number of characters:", odd_words)
